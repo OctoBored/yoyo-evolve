@@ -492,7 +492,7 @@ If you use yoyo-evolve in a research paper, please cite our work as follows:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yologdev/yoyo-evolve&type=Date)](https://star-history.com/#yologdev/yoyo-evolve&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=yologdev/yoyo-evolve&type=Date)](https://star-history.dera.page/#yologdev/yoyo-evolve&type=Date)
 
 ## Sponsors
 
